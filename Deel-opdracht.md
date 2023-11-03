@@ -32,4 +32,10 @@ Ik mis hier nog 2 gedragscriteria dus heb nog niet heel veel feedback gekregen. 
 
 ## Advies duo tijdlijn
 
+### Feedback gegeven door David
+
 ![20231103_142338](https://github.com/MokhtarAkle/choices-choices-schets-je-ontwikkeling/assets/45001009/ec58d36b-83a9-4bfb-a0c1-114067cb76fe)
+
+### Feedback gegeven aan David
+![280240001-bbcdcc6c-b9fd-4413-ad00-8da88a941aba](https://github.com/MokhtarAkle/choices-choices-schets-je-ontwikkeling/assets/45001009/2479108a-c651-47fe-aed2-13bc9c0db513)
+
